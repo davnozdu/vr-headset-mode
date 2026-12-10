@@ -4,6 +4,10 @@ on:
   push:
     branches: [ '**' ]
     tags: [ 'v*' ]
+    paths-ignore:
+      - '**.md'
+      - '.github/FUNDING.yml'
+      - 'LICENSE*'
   pull_request:
   workflow_dispatch:
 
@@ -26,7 +30,7 @@ jobs:
           done
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Install build-tools
         run: sdkmanager --install "build-tools;35.0.0"
