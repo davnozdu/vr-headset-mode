@@ -1,5 +1,7 @@
 # VR Headset Mode
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Модуль KernelSU / Magisk: VR-очки перестают быть монитором и становятся
 обычной гарнитурой. Телефон работает как всегда, а в очки идёт только звук.
 
@@ -165,3 +167,13 @@ vr-mode devices      # список своих очков и что воткну
 возвращается в `connected`. Поэтому демон применяет режим на каждой
 итерации опроса, а не только при изменении состояния. Задержка до двух
 секунд после подключения — за это время рабочий стол может успеть мигнуть.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
